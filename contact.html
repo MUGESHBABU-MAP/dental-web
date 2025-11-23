@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — VR Dental Care</title>
+  <meta name="description" content="Contact VR Dental Care — book appointments or ask questions." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%2300AFC1' d='M32 4c6 0 9 4 11 8 3 6 6 12 6 20 0 12-7 20-17 20s-17-8-17-20c0-8 3-14 6-20 2-4 5-8 11-8z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="logo">VR</span><span class="brand-text">Dental Care</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav id="mainNav" class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <h1>Contact & Bookings</h1>
+    <div class="contact-grid">
+      <section class="contact-form" id="book">
+        <h2>Book an Appointment</h2>
+        <form id="contactForm" novalidate>
+          <label>
+            Name
+            <input type="text" id="name" name="name" required placeholder="Full name">
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label>
+            Phone
+            <input type="tel" id="phone" name="phone" required inputmode="tel" placeholder="e.g. 8072888085">
+          </label>
+          <label>
+            Message
+            <textarea id="message" name="message" rows="5" required placeholder="Brief details about your request"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" id="submitBtn" class="btn primary">Send Message</button>
+            <button type="button" id="whatsappBtn" class="btn outline">Send via WhatsApp</button>
+          </div>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+        <p class="small">If the site isn't configured for direct sending, submitting will open your email client pre-filled to send to mugeshsample@gmail.com. To enable direct POST submissions, replace the Formspree endpoint in assets/js/script.js.</p>
+      </section>
+
+      <aside class="contact-info">
+        <h2>Our Clinic</h2>
+        <p><strong>Address</strong><br>123 Smile Lane, YourCity, YC 12345</p>
+        <p><strong>Phone</strong><br><a href="tel:+11234567890">+1 (123) 456-7890</a></p>
+        <p><strong>Email</strong><br><a href="mailto:info@vrdentalcare.example">info@vrdentalcare.example</a></p>
+        <h3>Opening Hours</h3>
+        <p>Mon–Fri: 8:00–17:00<br>Sat: 9:00–13:00</p>
+
+        <h3>Map</h3>
+        <div class="map-placeholder" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1505842465776-3d0f8f0b1f78?auto=format&fit=crop&w=800&q=60" alt="Map placeholder">
+          <p class="small">Replace with embedded Google Maps iframe.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col"><h4>VR Dental Care</h4><p><a href="index.html">Home</a></p></div>
+      <div class="footer-col"><h4>Hours</h4><p>Mon–Fri: 8:00–17:00</p></div>
+      <div class="footer-col social"><h4>Follow</h4><a href="#">Instagram</a></div>
+    </div>
+    <div class="site-credit">© <span id="year4"></span> VR Dental Care</div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
